@@ -94,6 +94,8 @@
 - **[claude-plugins-official](https://github.com/anthropics/claude-plugins-official)** — Собственные плагины Anthropic и маркетплейс claude-plugins-official. `Звёзды: 50.7k` · `Тип: Plugin` · `Агенты: Claude Code` · `Официальный`
 - **[codex-plugin-cc](https://github.com/openai/codex-plugin-cc)** — Запускает ревью кода в Codex и передаёт ему задачи прямо из Claude Code. `Звёзды: 36.2k` · `Тип: Plugin` · `Агенты: Claude Code, Codex` · `Официальный`
 - **[knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins)** — Плагины под разные рабочие роли, созданные для Claude Cowork и совместимые с Claude Code. `Звёзды: 38.7k` · `Тип: Plugin` · `Агенты: Claude Code` · `Официальный`
+- **[Ozon или Wildberries](https://github.com/mpdata-dev/ozon-or-wildberries)** — Сравнивает один и тот же товар на двух площадках для покупателя. `Тип: Plugin` · `Агенты: Claude Code`
+- **[Почему упали продажи](https://github.com/mpdata-dev/wb-ozon-seller-analyst)** — По данным кабинета продавца находит товар, на котором упали заказы. `Тип: Plugin` · `Агенты: Claude Code`
 
 ### Claude Code: MCP-серверы
 
@@ -496,6 +498,7 @@ Zed планирует отказаться от расширений с MCP-с�
 - **[Vercel Agent Skills](https://github.com/vercel-labs/agent-skills)** — Навыки для React, веб-дизайна и оптимизации под Vercel. `Звёзды: 36.4k` · `Тип: Skill` · `Агенты: Любой агент` · `Официальный`
 - **[VoltAgent skill collection](https://github.com/VoltAgent/claude-code-skills)** — Подборка навыков от команд разработчиков и сообщества, ранее awesome-agent-skills. `Звёзды: 38.6k` · `Тип: Directory` · `Агенты: Claude Code, Codex, OpenCode, Cursor, Gemini CLI, GitHub Copilot`
 - **[Vue Skills](https://github.com/vuejs-ai/skills)** — Навыки разработки на Vue 3, основанные на реальных проблемах. `Звёзды: 3.5k` · `Тип: Skill` · `Агенты: Claude Code`
+- **[Навыки Ozon и Wildberries](https://github.com/mpdata-dev/ozon-wildberries-skills)** — Цены конкурентов, место в поиске и разбор отзывов для продавца на маркетплейсах. `Тип: Skill` · `Агенты: Claude Code, Codex, Cursor`
 
 ### Универсальные MCP-серверы
 
@@ -520,6 +523,7 @@ Zed планирует отказаться от расширений с MCP-с�
 - **[MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP)** — Собирает, запускает и отлаживает проекты iOS и macOS, ранее XcodeBuildMCP. `Звёзды: 6.7k` · `Тип: MCP Server` · `Агенты: Любой MCP-клиент`
 - **[n8n-mcp](https://github.com/czlonkowski/n8n-mcp)** — Создаёт, редактирует и отлаживает процессы n8n. `Звёзды: 23.5k` · `Тип: MCP Server` · `Агенты: Любой MCP-клиент`
 - **[notion-mcp-server](https://github.com/makenotion/notion-mcp-server)** — Сервер Notion для собственного размещения; сейчас Notion поддерживает только свой удалённый сервер. `Звёзды: 4.8k` · `Тип: MCP Server` · `Агенты: Любой MCP-клиент` · `Официальный` · `Не поддерживается`
+- **[Ozon Prices](https://github.com/mpdata-dev/ozon-prices-mcp)** — Подключение по MCP к ценам, остаткам и отзывам товаров Ozon. `Тип: MCP Server` · `Агенты: Claude Code, Codex, Cursor`
 - **[pal-mcp-server](https://github.com/BeehiveInnovations/pal-mcp-server)** — Подключает агента к другим моделям и CLI-агентам, чтобы получить второе мнение. `Звёзды: 11.9k` · `Тип: MCP Server` · `Агенты: Любой MCP-клиент`
 - **[playwright-mcp](https://github.com/microsoft/playwright-mcp)** — Автоматизация браузера через структурированные снимки дерева доступности. `Звёзды: 41.5k` · `Тип: MCP Server` · `Агенты: Любой MCP-клиент` · `Официальный`
 - **[Postgres MCP Pro](https://github.com/crystaldba/postgres-mcp)** — Доступ к Postgres с подбором индексов, планами запросов и проверкой состояния. `Звёзды: 3.6k` · `Тип: MCP Server` · `Агенты: Любой MCP-клиент`
@@ -530,6 +534,7 @@ Zed планирует отказаться от расширений с MCP-с�
 - **[Supabase MCP](https://github.com/supabase/mcp)** — Подключает проекты Supabase к ИИ-ассистентам. `Звёзды: 3.1k` · `Тип: MCP Server` · `Агенты: Любой MCP-клиент` · `Официальный`
 - **[terraform-mcp-server](https://github.com/hashicorp/terraform-mcp-server)** — Работает с API Terraform Registry и HCP Terraform. `Звёзды: 1.6k` · `Тип: MCP Server` · `Агенты: Любой MCP-клиент` · `Официальный`
 - **[Unity-MCP](https://github.com/IvanMurzak/Unity-MCP)** — Подключает агентов к редактору Unity для работы со сценами, ресурсами и скриптами. `Звёзды: 4.9k` · `Тип: MCP Server` · `Агенты: Любой MCP-клиент`
+- **[Wildberries Competitors](https://github.com/mpdata-dev/wildberries-competitors-mcp)** — Показывает по MCP, какие товары стоят выше вашего в поиске Wildberries. `Тип: MCP Server` · `Агенты: Claude Code, Codex, Cursor`
 
 ### Фреймворки для агентов
 
